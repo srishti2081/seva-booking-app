@@ -1,0 +1,12 @@
+.cart { padding: 20px; }
+.heading { font-size: 26px; font-weight: bold; margin-bottom: 20px; }
+.empty { font-size: 18px; color: #777; }
+.cartList { display: flex; flex-direction: column; gap: 15px; }
+.cartItem { display: flex; align-items: center; gap: 15px; padding: 12px; border: 1px solid #ddd; border-radius: 6px; background: #fff; }
+.image { width: 90px; height: 90px; object-fit: cover; border-radius: 6px; }
+.info { flex: 1; }
+.price { font-size: 18px; color: green; font-weight: bold; }
+.removeBtn { padding: 8px 14px; background-color: #c62828; color: white; border: none; border-radius: 6px; cursor: pointer; }
+.summary { margin-top: 25px; padding: 15px; border-top: 1px solid #ccc; }
+.totalText { font-size: 20px; font-weight: bold; margin-bottom: 15px; }
+.checkoutBtn { padding: 12px 20px; background-color: #222; color: white; border: none; border-radius: 6px; cursor: pointer; font-size: 16px; }

@@ -1,0 +1,21 @@
+.checkout { padding: 20px; }
+.heading { font-size: 28px; font-weight: bold; margin-bottom: 20px; }
+.section { padding: 15px; margin-bottom: 25px; background: #f9f9f9; border-radius: 8px; border: 1px solid #ddd; }
+.input { width: 100%; padding: 12px; margin-bottom: 12px; border-radius: 6px; border: 1px solid #ccc; }
+.btn {
+  padding: 12px 20px;
+  background: #222;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 12px;
+}
+
+.paymentButtons {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+.red { color: red; }
+.green { color: green; font-weight: bold; }

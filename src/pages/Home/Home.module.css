@@ -1,0 +1,5 @@
+.home { padding: 20px; }
+.heading { font-size: 28px; font-weight: bold; margin-bottom: 20px; }
+.sevaGrid { display: flex; flex-wrap: wrap; gap: 20px; }
+.loading { margin: 20px 0; font-size: 18px; color: #555; }
+.loadMoreBtn { margin-top: 20px; padding: 12px 20px; background-color: #222; color: #fff; border: none; cursor: pointer; border-radius: 6px; font-size: 16px; }

@@ -1,0 +1,34 @@
+import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
+import UserSlider from '../UserSlider/UserSlider';
+import styles from './Navbar.module.css';
+
+export default function Navbar() {
+  const [openSlider, setOpenSlider] = useState(false);
+
+  return (
+    <>
+      <nav className={styles.navbar}>
+        <div className={styles.logo}>
+          <Link to="/">Seva Booking</Link>
+        </div>
+
+        <div className={styles.links}>
+          <Link to="/" className={styles.link}>Home</Link>
+          <Link to="/cart" className={styles.link}>Cart</Link>
+
+          {/* User icon / button */}
+          <button
+            className={styles.userButton}
+            onClick={() => setOpenSlider(true)}
+          >
+            User
+          </button>
+        </div>
+      </nav>
+
+      {/* Slider Component */}
+      {openSlider && <UserSlider onClose={() => setOpenSlider(false)} />}
+    </>
+  );
+}
