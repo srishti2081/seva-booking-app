@@ -6,7 +6,7 @@ import { addToCart, removeFromCart, selectCartItems } from "../../redux/slices/c
 export default function SevaCard({ seva }) {
   const dispatch = useDispatch();
 
-  // Get cart items to check if this seva is already added
+  
   const cartItems = useSelector(selectCartItems);
 
   const isAdded = cartItems.some((item) => item.id === seva.id);

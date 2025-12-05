@@ -35,7 +35,7 @@ export default function Checkout() {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
 
-  // SAFE USER OBJECT (no null errors)
+  
   const user = useSelector(selectUser) || { contact: "" };
 
   const exists = useSelector(selectUserExists);
