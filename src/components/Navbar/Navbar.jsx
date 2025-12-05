@@ -12,7 +12,6 @@ export default function Navbar() {
       <nav className={styles.navbar}>
         <div className={styles.logo}>
           <Link to="/" className={styles.logoLink}>
-            <img src={logo} alt="Logo" className={styles.logoImg} />
             Seva Booking
           </Link>
         </div>

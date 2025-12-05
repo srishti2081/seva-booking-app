@@ -4,7 +4,7 @@ export const fetchSevas = createAsyncThunk(
   'sevas/fetchSevas',
   async ({ page = 1, pageSize = 10 } = {}) => {
     const mockSevas = [
-      { id: 1, title: "Maha Aarti", media: "", price: 500, discountedPrice: 300, description: "Evening aarti booking" },
+      { id: 1, title: "Maha Aarti", media: "https://media.istockphoto.com/id/1166535283/photo/sacred-fire.jpg?s=1024x1024&w=is&k=20&c=vT39__gejBBKxB1tZ0Jsgs9ZA21DZj-GhSKVOJWLVFk=", price: 500, discountedPrice: 300, description: "Evening aarti booking" },
       { id: 2, title: "Rudrabhishek", media: "", price: 800, discountedPrice: 500, description: "Rudrabhishek pooja" },
       { id: 3, title: "Vishnu Sahasranama", media: "", price: 600, discountedPrice: 400, description: "Morning pooja service" },
       { id: 4, title: "Ganapati Homam", media: "", price: 1200, discountedPrice: 900, description: "Special Homam booking" },
